@@ -1,0 +1,7 @@
+.sync-meta/
+node_modules/
+.wrangler/
+.dev.vars
+dist/
+*.log
+.DS_Store
