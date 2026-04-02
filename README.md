@@ -23,7 +23,7 @@ Folder ini adalah paket distribusi user yang sudah dipangkas dari file developme
 ## Checklist Setup User Baru
 
 1. Siapkan Google Sheets utama beserta sheet minimal: `Settings`, `Users`, `Orders`, `Access_Rules`, dan `Pages`.
-2. Buka `Extensions` -> `Apps Script`, lalu paste isi [appscript.js](/d:/kelasjagoan3/appscript.js) ke project Apps Script online.
+2. Buka `Extensions` -> `Apps Script`, lalu paste isi [appscript.js](./appscript.js) ke project Apps Script online.
 3. Deploy Apps Script sebagai `Web app`, lalu simpan URL `/exec` hasil deploy untuk dipakai di Worker.
 4. Buka `Project Settings` di Apps Script online, lalu isi `Script Properties` minimal berikut:
    - `moota_token`: secret token Moota yang aktif

@@ -1,7 +1,7 @@
 {
-  "name": "cepaticu3-installer",
+  "name": "pondoksehatbbhs",
   "private": true,
-  "description": "Distribution-ready installer package for CepatIcu3",
+  "description": "Distribution-ready installer package for pondoksehatbbhs",
   "scripts": {
     "setup": "node setup.js",
     "validate": "node validate-config.js",
